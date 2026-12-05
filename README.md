@@ -5,9 +5,25 @@
 **`Cientista da Computação`**
 
 <div align ="center">
+  (Versão em PORTUGUÊS)
+  
     Olá! 
-    O meu nome é Jeferson Brandão de Novaes, tenho 19 anos, concluí o Ensino Médio pela Evandro Caiafa Esquível, e sou formado pelo curso técnico Análise e Desenvolvimento de Sistemas pela ETEC Jucelino Kubitschek.
-    Atualmente, estou cursando Ciência da Computação na Universidade Estadual do Piauí (UESPI), estudando tanto o conceito quanto a base da tecnologia e programação.
+    O meu nome é Jeferson Brandão de Novaes, tenho 19 anos, concluí o Ensino Médio pela Evandro Caiafa Esquível, 
+    e sou formado pelo curso técnico Análise e Desenvolvimento de Sistemas pela ETEC Jucelino Kubitschek.
+    Atualmente, estou cursando Ciência da Computação na Universidade Estadual do Piauí (UESPI), estudando
+    tanto o conceito quanto a base da tecnologia e programação.
+    
+---
+
+(ENGLISH Version)
+
+    Hello! 
+    My name is Jeferson Brandão de Novaes. I am 19 years old, a graduate of the Evandro Caiafa Esquível high school,
+    and I hold a technical certificate in Systems Analysis and Development from ETEC Jucelino Kubitschek.
+    Currently, I am pursuing a degree in Computer Science at the State University of Piauí (UESPI),
+    where I am studying both the fundamental concepts and the underlying principles of technology and programming.
+
+    
 
 
 
