@@ -47,7 +47,6 @@
   />
 
 
-
 ### 🤖 TECNOLOGIAS
 
 
@@ -141,9 +140,8 @@
 />
           
         
----
-### 📞 REDES SOCIAIS
 
+### 📞 REDES SOCIAIS
 
  <div> 
    
@@ -156,6 +154,7 @@
   
 </div>
 
+---
 
 <!-- Cobra do GitHub -->
 <!-- <img src="https://raw.githubusercontent.com/JefersonBran/JefersonBran/output/snake.svg" alt="Snake animation" /> -->
